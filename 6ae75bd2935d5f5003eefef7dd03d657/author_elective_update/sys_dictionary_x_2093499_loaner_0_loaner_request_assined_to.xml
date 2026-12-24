@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="assined_to" table="x_2093499_loaner_0_loaner_request">
+        <active>true</active>
+        <array>false</array>
+        <attributes/>
+        <audit>false</audit>
+        <calculation/>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label>Assigned to</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assined_to</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="Reference">reference</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <name>x_2093499_loaner_0_loaner_request</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sys_user">sys_user</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-24 05:40:43</sys_created_on>
+        <sys_id>485cab1a93dd5f5003eefef7dd03d633</sys_id>
+        <sys_name>Assigned to</sys_name>
+        <sys_package display_value="Loaner Request" source="x_2093499_loaner_0">6ae75bd2935d5f5003eefef7dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</sys_scope>
+        <sys_update_name>sys_dictionary_x_2093499_loaner_0_loaner_request_assined_to</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-24 05:52:24</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</application>
+        <file_path/>
+        <instance_id>146cb08afb0f66185704f3585eefdc89</instance_id>
+        <instance_name>dev350797</instance_name>
+        <name>sys_dictionary_x_2093499_loaner_0_loaner_request_assined_to</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="assined_to" table="x_2093499_loaner_0_loaner_request"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Assigned to</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>assined_to</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Reference">reference</internal_type><mandatory>false</mandatory><max_length>32</max_length><name>x_2093499_loaner_0_loaner_request</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference display_value="" name="sys_user">sys_user</reference><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-24 05:40:43</sys_created_on><sys_id>485cab1a93dd5f5003eefef7dd03d633</sys_id><sys_name>Assigned to</sys_name><sys_package display_value="Loaner Request" source="x_2093499_loaner_0">6ae75bd2935d5f5003eefef7dd03d657</sys_package><sys_policy/><sys_scope display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</sys_scope><sys_update_name>sys_dictionary_x_2093499_loaner_0_loaner_request_assined_to</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-24 05:52:24</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>-1976322646</payload_hash>
+        <record_name>Loaner Request.Assigned to</record_name>
+        <reverted_from/>
+        <source>aae75bd2935d5f5003eefef7dd03d65d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-24 05:52:24</sys_created_on>
+        <sys_id>87fe6b5e93dd5f5003eefef7dd03d68c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2a69b988d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-24 05:52:24</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>47fe6b5e88dd5f501ed8db441c65958b</update_guid>
+        <update_guid_history>47fe6b5e88dd5f501ed8db441c65958b:-1976322646,0c5cab1afbdd5f501c035f7ca7e424a4:1542451441,885cab1a6add5f5021a6944c50c94f96:-1228564884</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-24 05:52:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>59fdf5d61c2d49259c037a2a2a952729</sys_id>
+        <sys_metadata>485cab1a93dd5f5003eefef7dd03d633</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Assigned to</sys_name>
+        <sys_package display_value="Loaner Request" source="x_2093499_loaner_0">6ae75bd2935d5f5003eefef7dd03d657</sys_package>
+        <sys_parent display_value="Loaner Request">6683271a939d5f5003eefef7dd03d68f</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</sys_scope>
+        <sys_scope_delete display_value="">076c3a186a874cd88c28dec504efe164</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_2093499_loaner_0_loaner_request_assined_to</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_2093499_loaner_0_loaner_request_assined_to">87fe6b5e93dd5f5003eefef7dd03d68c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-24 05:52:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

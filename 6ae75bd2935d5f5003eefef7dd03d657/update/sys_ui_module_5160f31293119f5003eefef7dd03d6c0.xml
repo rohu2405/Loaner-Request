@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Loaner Request">e4fd6bda93dd5f5003eefef7dd03d6ca</application>
+        <filter table="x_2093499_loaner_0_loaner_request">active=true^assigned_to=^EQ<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="false" field="assigned_to" goto="false" newquery="false" operator="=" or="false" value=""/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter>
+        <name>Open - Unassigned</name>
+        <order>500</order>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles/>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-24 05:59:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5160f31293119f5003eefef7dd03d6c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open - Unassigned</sys_name>
+        <sys_package display_value="Loaner Request" source="x_2093499_loaner_0">6ae75bd2935d5f5003eefef7dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</sys_scope>
+        <sys_update_name>sys_ui_module_5160f31293119f5003eefef7dd03d6c0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-24 05:59:40</sys_updated_on>
+        <table>x_2093499_loaner_0_loaner_request</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+</record_update>
