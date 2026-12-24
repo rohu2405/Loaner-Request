@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default user role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>nn5Cku0/n3uONGtlx2Majn6bCH9pO46pZopdyIQMwCU=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2093499_loaner_0.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-24 04:11:36</sys_created_on>
+        <sys_id>66e75bd2935d5f5003eefef7dd03d68e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2093499_loaner_0.user</sys_name>
+        <sys_package display_value="Loaner Request" source="x_2093499_loaner_0">6ae75bd2935d5f5003eefef7dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</sys_scope>
+        <sys_update_name>sys_user_role_66e75bd2935d5f5003eefef7dd03d68e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-24 04:11:36</sys_updated_on>
+    </sys_user_role>
+</record_update>
