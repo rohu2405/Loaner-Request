@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="69e50cff931d979003eefef7dd03d691" sys_domain="global" table="x_2093499_loaner_0_loaner_request" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-28 04:44:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ade50cff931d979003eefef7dd03d697</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2093499_loaner_0_loaner_request" name="x_2093499_loaner_0_loaner_request" sys_domain="global" view="Default view">69e50cff931d979003eefef7dd03d691</sys_ui_form>
+            <sys_ui_section caption="Loaner Request" display_value="Loaner Request" name="x_2093499_loaner_0_loaner_request" sys_domain="global" view="Default view">e1e50cff931d979003eefef7dd03d630</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-28 04:44:55</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-28 04:52:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f187c8b3935d979003eefef7dd03d6ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2093499_loaner_0_loaner_request" name="x_2093499_loaner_0_loaner_request" sys_domain="global" view="Default view">69e50cff931d979003eefef7dd03d691</sys_ui_form>
+            <sys_ui_section caption="Log" display_value="Log" name="x_2093499_loaner_0_loaner_request" sys_domain="global" view="Default view">b587c8b3935d979003eefef7dd03d6ab</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-28 04:52:02</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-28 04:59:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>655940b7935d979003eefef7dd03d6a5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2093499_loaner_0_loaner_request" name="x_2093499_loaner_0_loaner_request" sys_domain="global" view="Default view">69e50cff931d979003eefef7dd03d691</sys_ui_form>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_2093499_loaner_0_loaner_request" sys_domain="global" view="Default view">e15940b7935d979003eefef7dd03d694</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-28 04:59:56</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_2093499_loaner_0_loaner_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-28 04:44:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>69e50cff931d979003eefef7dd03d691</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2093499_loaner_0_loaner_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Loaner Request" source="x_2093499_loaner_0">6ae75bd2935d5f5003eefef7dd03d657</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</sys_scope>
+            <sys_update_name>sys_ui_form_sections_69e50cff931d979003eefef7dd03d691</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-28 04:44:55</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>
