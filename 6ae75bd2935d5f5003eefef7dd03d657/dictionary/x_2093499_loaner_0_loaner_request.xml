@@ -1,16 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6683271a939d5f5003eefef7dd03d68f" label="Loaner Request" max_length="40" name="x_2093499_loaner_0_loaner_request" type="collection">
-        <element display="true" label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
-        <element label="Active" max_length="40" name="active" type="boolean"/>
-        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
-        <element attributes="edge_encryption_enabled=true" choice="1" label="State" max_length="40" name="state" type="string">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="6683271a939d5f5003eefef7dd03d68f" label="Loaner Request" max_length="40" name="x_2093499_loaner_0_loaner_request" type="collection">
+        <element label="Opened by" max_length="32" name="opened_by" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Depot" max_length="40" name="depot" type="string">
             <choice>
-                <element inactive_on_update="false" label="Closed" sequence="0" value="Closed"/>
-                <element inactive_on_update="false" label="Open" sequence="1" value="Open"/>
+                <element inactive_on_update="false" label="New York" sequence="0" value="ny"/>
+                <element inactive_on_update="false" label="Sydney" sequence="5" value="sydney"/>
+                <element inactive_on_update="false" label="Santa Clara" sequence="3" value="sc"/>
+                <element inactive_on_update="false" label="London" sequence="1" value="london"/>
+                <element inactive_on_update="false" label="Buenos Aires" sequence="2" value="ba"/>
+                <element inactive_on_update="false" label="Other" sequence="6" value="other"/>
+                <element inactive_on_update="false" label="Singapore" sequence="4" value="singapore"/>
+            </choice>
+        </element>
+        <element display="true" label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Priority" max_length="40" name="priority" type="string">
+            <choice/>
+        </element>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Work notes" max_length="500" name="work_notes" type="string"/>
+        <element label="Closed by" max_length="40" name="closed_by" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Start date" mandatory="true" max_length="40" name="start_date" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Location to be used" max_length="40" name="location_to_be_used" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="1000" name="description" type="string"/>
+        <element label="Closed" max_length="255" name="closed" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Configuration item" max_length="32" name="configuration_item" reference="cmdb_ci" type="reference"/>
+        <element label="Opened" max_length="255" name="opened" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Requested for" mandatory="true" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Short description" max_length="100" name="short_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="End date" mandatory="true" max_length="40" name="end_date" type="glide_date_time"/>
+        <element label="Other" max_length="40" name="other" type="string"/>
+        <element choice="3" label="Item type" max_length="40" name="item_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Mobile Phone" sequence="1" value="cmdb_ci_mobile_device"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="cmdb_ci_computer"/>
+                <element inactive_on_update="false" label="Projector" sequence="2" value="cmdb_ci_projector"/>
+            </choice>
+        </element>
+        <element label="Additional comments" max_length="500" name="additional_comments" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="13" label="State" max_length="40" name="state" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Requested" sequence="0" value="13"/>
+                <element inactive_on_update="false" label="Closed Complete" sequence="6" value="3"/>
+                <element inactive_on_update="false" label="Checked Out" sequence="4" value="17"/>
+                <element inactive_on_update="false" label="Deployment Prep" sequence="2" value="15"/>
+                <element inactive_on_update="false" label="Ready for Pickup" sequence="3" value="16"/>
+                <element inactive_on_update="false" label="Reserved" sequence="1" value="14"/>
+                <element inactive_on_update="false" label="Post Deployment" sequence="5" value="18"/>
             </choice>
         </element>
         <index name="index">
             <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="configuration_item"/>
+        </index>
+        <index name="index3">
+            <element name="opened_by"/>
+        </index>
+        <index name="index4">
+            <element name="requested_for"/>
         </index>
     </element>
 </database>
