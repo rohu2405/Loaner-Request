@@ -22,7 +22,7 @@
         <query/>
         <report/>
         <require_confirmation>true</require_confirmation>
-        <roles/>
+        <roles>x_2093499_loaner_0.admin</roles>
         <route/>
         <screen/>
         <sys_class_name>sys_app_module</sys_class_name>
@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c4ca7f9293519f5003eefef7dd03d67b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Open - Unassigned</sys_name>
         <sys_overrides/>
         <sys_package display_value="Loaner Request" source="x_2093499_loaner_0">6ae75bd2935d5f5003eefef7dd03d657</sys_package>
@@ -39,7 +39,7 @@
         <sys_scope display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</sys_scope>
         <sys_update_name>sys_app_module_c4ca7f9293519f5003eefef7dd03d67b</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-24 06:44:39</sys_updated_on>
+        <sys_updated_on>2026-12-29 06:07:51</sys_updated_on>
         <timeline_page/>
         <title>Open - Unassigned</title>
         <uncancelable>false</uncancelable>
