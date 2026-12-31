@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>New Loaner Task</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Loaner Task</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">dd21b6f78c5103100a22deb6dd2b4e61</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-31 04:40:12</sys_created_on>
+        <sys_id>e991e72093695f9003eefef7dd03d63d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Loaner Task</sys_name>
+        <sys_package display_value="Loaner Request" source="x_2093499_loaner_0">6ae75bd2935d5f5003eefef7dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">6ae75bd2935d5f5003eefef7dd03d657</sys_scope>
+        <sys_update_name>sys_wizard_answer_e991e72093695f9003eefef7dd03d63d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-31 04:40:12</sys_updated_on>
+        <table/>
+        <target_url>x_2093499_loaner_0_loaner_task.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>
